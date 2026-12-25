@@ -138,3 +138,9 @@ with paced beats (102, 104, 107 and 217) are also not used.
 
 If you publish work based on this data, cite the databases as described on their
 PhysioNet pages.
+
+## License
+
+The code and the trained model are available under the [MIT License](LICENSE).
+The ECG databases are not covered by it; they have their own licenses, listed on
+their PhysioNet pages.
