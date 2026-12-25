@@ -1,0 +1,134 @@
+
+CATEGORY DISTRIBUTION ACROSS DATA SPLITS
+===========================================================================
+
+Checking Training record: 101
+
+Checking Training record: 106
+
+Checking Training record: 108
+
+Checking Training record: 109
+
+Checking Training record: 112
+
+Checking Training record: 114
+
+Checking Training record: 115
+
+Checking Training record: 116
+
+Checking Training record: 119
+
+Checking Training record: 122
+
+Checking Training record: 201
+
+Checking Training record: 203
+
+Checking Training record: 205
+
+Checking Training record: 207
+
+Checking Training record: 208
+
+Checking Training record: 209
+
+Checking Training record: 223
+
+Checking Training record: 230
+
+TRAINING
+A: 0
+E: 0
+F: 0
+J: 0
+L: 0
+N: 2254
+R: 0
+S: 0
+V: 1
+a: 0
+e: 0
+j: 0
+
+Checking Validation record: 118
+
+Checking Validation record: 124
+
+Checking Validation record: 215
+
+Checking Validation record: 220
+
+VALIDATION
+A: 94
+E: 0
+F: 0
+J: 0
+L: 0
+N: 1952
+R: 0
+S: 0
+V: 0
+a: 0
+e: 0
+j: 0
+
+Checking Testing record: 100
+
+Checking Testing record: 103
+
+Checking Testing record: 105
+
+Checking Testing record: 111
+
+Checking Testing record: 113
+
+Checking Testing record: 117
+
+Checking Testing record: 121
+
+Checking Testing record: 123
+
+Checking Testing record: 200
+
+Checking Testing record: 210
+
+Checking Testing record: 212
+
+Checking Testing record: 213
+
+Checking Testing record: 214
+
+Checking Testing record: 219
+
+Checking Testing record: 221
+
+Checking Testing record: 222
+
+Checking Testing record: 228
+
+Checking Testing record: 231
+
+Checking Testing record: 232
+
+Checking Testing record: 233
+
+Checking Testing record: 234
+
+TESTING
+A: 0
+E: 0
+F: 0
+J: 50
+L: 0
+N: 2700
+R: 0
+S: 0
+V: 3
+a: 0
+e: 0
+j: 0
+
+Analysis completed!
+Saved to outputs/dataset_category_distribution.csv

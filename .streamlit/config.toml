@@ -1,0 +1,7 @@
+[server]
+# Only reachable from this computer, because ECGs are private data
+address = "localhost"
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false

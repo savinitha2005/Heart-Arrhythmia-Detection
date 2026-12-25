@@ -1,0 +1,15 @@
+# Environment and caches
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+.streamlit/secrets.toml
+
+# Downloaded and generated data (see README)
+data/
+outputs/*.npz
+outputs/*_heartbeats.csv
+
+# Local copies of earlier versions
+backup_*/
